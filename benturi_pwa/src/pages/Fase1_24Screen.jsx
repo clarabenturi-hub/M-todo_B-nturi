@@ -514,51 +514,6 @@ export default function Fase1_24Screen({ user, token, onLoginClick, onNavigateTo
                   <div className="subtitle" style={{ fontSize: "clamp(11px, 2.9vw, 13px)", opacity: 0.9, textTransform: "none", maxWidth: "620px", margin: "0 auto", lineHeight: "1.45" }}>
                     Antes de abrir la matriz probabilística de 24 cartas, el Algoritmo necesita medir tu nivel vibracional para ubicar qué fila corresponde a tu Pasado, Presente y Futuro.
                   </div>
-
-                  <div className="mt-16" style={{ width: "100%", maxWidth: "560px", margin: "16px auto 0" }}>
-                    {!videoError ? (
-                      <video
-                        controls
-                        preload="metadata"
-                        playsInline
-                        onError={() => setVideoError(true)}
-                        style={{
-                          width: "100%",
-                          borderRadius: "12px",
-                          border: "1.5px solid rgba(0, 229, 255, 0.4)",
-                          background: "black",
-                          boxShadow: "0 8px 24px rgba(0,0,0,0.5)",
-                          display: "block"
-                        }}
-                      >
-                        <source src="/assets/videos/fase2.mp4" type="video/mp4" />
-                      </video>
-                    ) : (
-                      <div
-                        style={{
-                          width: "100%",
-                          padding: "24px 16px",
-                          borderRadius: "12px",
-                          border: "1.5px solid rgba(0, 229, 255, 0.35)",
-                          background: "linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(11, 25, 44, 0.95))",
-                          display: "flex",
-                          flexDirection: "column",
-                          alignItems: "center",
-                          justifyContent: "center",
-                          boxShadow: "0 8px 24px rgba(0,0,0,0.4)",
-                          textAlign: "center"
-                        }}
-                      >
-                        <div style={{ fontSize: "32px", marginBottom: "8px" }}>🔺 ✨ 🔺</div>
-                        <div style={{ fontSize: "15px", fontWeight: "800", color: "#00e5ff", letterSpacing: "0.5px" }}>
-                          PROTOCOLO VIBRACIONAL DE LA PIRÁMIDE DEL AMOR
-                        </div>
-                        <div style={{ fontSize: "12px", color: "#cbd5e1", marginTop: "6px", maxWidth: "400px", lineHeight: "1.45" }}>
-                          Conexión energética directa con Clara Bénturi para calibrar los 3 poderes del Método.
-                        </div>
-                      </div>
-                    )}
-                  </div>
                 </div>
 
                 <div className="glass-card" style={{ textAlign: "center" }}>
@@ -793,25 +748,14 @@ export default function Fase1_24Screen({ user, token, onLoginClick, onNavigateTo
         {showVideoModal && (
           <Dialog title="VÍDEO EXPLICATIVO: LA VIBRACIÓN DEL AMOR" onClose={() => setShowVideoModal(false)}>
             <div style={{ textAlign: 'center' }}>
-              {!videoError ? (
-                <video 
-                  controls 
-                  autoPlay
-                  playsInline 
-                  onError={() => setVideoError(true)}
-                  style={{ width: '100%', borderRadius: '12px', background: 'black', maxHeight: '55vh' }}
-                >
-                  <source src="/assets/videos/fase2.mp4" type="video/mp4" />
-                </video>
-              ) : (
-                <div style={{ padding: '24px 16px', background: 'rgba(0,0,0,0.4)', borderRadius: '12px', border: '1px solid rgba(0,229,255,0.3)' }}>
-                  <div style={{ fontSize: '32px', marginBottom: '8px' }}>✨ 🔺 ✨</div>
-                  <div style={{ fontSize: '14px', fontWeight: '700', color: '#00e5ff' }}>CALIBRACIÓN VIBRACIONAL DIRECTA</div>
-                  <p style={{ fontSize: '12px', marginTop: '8px', color: '#cbd5e1', lineHeight: '1.5' }}>
-                    Responde al cuestionario de 55 preguntas para identificar tu nivel vibracional en la Pirámide del Amor.
-                  </p>
-                </div>
-              )}
+              <iframe
+                style={{ width: '100%', aspectRatio: '9/16', borderRadius: '12px', border: '1.5px solid rgba(127,179,213,0.4)', background: 'black', display: 'block', maxHeight: '60vh' }}
+                src="https://www.youtube.com/embed/vCMGqr6WRKs?rel=0&modestbranding=1&controls=0&vq=hd1080&iv_load_policy=3"
+                title="Vídeo Pirámide del Amor (Ama)"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
               <p style={{ fontSize: '12px', marginTop: '12px', opacity: 0.9, lineHeight: '1.4' }}>
                 Clara Bénturi te explica cómo funciona la Pirámide del Amor y por qué calibra el pasado y futuro de tu tirada de 24 cartas.
               </p>
